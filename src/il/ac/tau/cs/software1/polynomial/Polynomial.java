@@ -5,44 +5,33 @@ package il.ac.tau.cs.software1.polynomial;
  */
 public class Polynomial {
 
-	// TODO (Question 1): add the field(s) that represent the polynomial. Use arrays only.
+	private double[] coefficients;
 
-	/*
-	 * Creates the zero polynomial: p(x) = 0 for every x.
-	 */
 	public Polynomial() {
-		// TODO (Question 1): implement
+		this.coefficients = new double[]{0.0};
 	}
 
-	/*
-	 * Creates a new polynomial with the given coefficients:
-	 * coefficients[i] is the coefficient of x^i.
-	 *
-	 * @pre: coefficients != null && coefficients.length >= 1
-	 * @post: later changes to the given array do not change this polynomial
-	 */
 	public Polynomial(double[] coefficients) {
-		// TODO (Question 1): implement
+		this.coefficients = new double[coefficients.length];
+        for (int i = 0; i < coefficients.length; i++) {
+            this.coefficients[i] = coefficients[i];
+        }
 	}
 
-	/*
-	 * Returns the degree of this polynomial: the largest exponent whose coefficient is not 0.
-	 * The degree of the zero polynomial is 0.
-	 */
 	public int getDegree() {
-		// TODO (Question 1): implement
-		return 0;
+		for (int i = this.coefficients.length - 1; i > 0; i--) {
+            if (this.coefficients[i] != 0.0) {
+                return i;
+            }
+        }
+        return 0;
 	}
 
-	/*
-	 * Returns the coefficient of x^n in this polynomial
-	 * (which is 0 if n is larger than the degree).
-	 *
-	 * @pre: n >= 0
-	 */
 	public double getCoefficient(int n) {
-		// TODO (Question 1): implement
-		return 0.0;
+		if (n >= 0 && n < this.coefficients.length) {
+            return this.coefficients[n];
+        }
+        return 0.0;
 	}
 
 	/*
