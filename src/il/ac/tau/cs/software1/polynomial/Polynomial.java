@@ -9,9 +9,9 @@ public class Polynomial {
 	}
 
 	public Polynomial(double[] coefficients) {
-		coefficients = new double[coefficients.length];
+		this.coefficients = new double[coefficients.length];
         for (int i = 0; i < coefficients.length; i++) {
-            coefficients[i] = coefficients[i];
+            this.coefficients[i] = coefficients[i];
         }
 	}
 
