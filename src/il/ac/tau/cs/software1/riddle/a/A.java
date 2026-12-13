@@ -1,8 +1,5 @@
 package il.ac.tau.cs.software1.riddle.a;
 
-/**
- * Question 7: change only the code inside printA().
- */
 public class A {
 	
 	private B b;
@@ -12,7 +9,8 @@ public class A {
 	}
 
 	public void printA() {
-		System.out.println("A1");
-		System.out.println("A2");
+    System.out.println("A1");
+    System.out.println(b.getIPlus() - 1);
+    System.out.println("A2");
 	}
 }
