@@ -1,8 +1,5 @@
 package il.ac.tau.cs.software1.riddle.d;
 
-/**
- * Question 10: change only the arguments of the four calls to setI (marked with "replace").
- */
 public class A {
 
 	private int l = 7;
